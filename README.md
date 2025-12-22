@@ -59,35 +59,9 @@ This project aims to improve accessibility and user independence through a low-c
 
 ---
 
-## ⚠️ Limitations
-- Performance may vary under extreme lighting conditions  
-- Requires initial calibration for accurate eye tracking  
-- Prolonged use may cause eye strain  
-
----
-
 ## 🔮 Future Scope
 - Integration of machine learning for improved accuracy  
 - Wireless connectivity (Bluetooth / Wi-Fi)  
 - Voice assistance integration  
 - Mobile device and wheelchair control  
 - Improved user interface and adaptive calibration  
-
----
-
-## 👩‍💻 Developed By
-**Manasa Reddy Y**  
-B.Tech – Artificial Intelligence & Machine Learning  
-
----
-
-## 📚 References
-1. M. P. Paing, A. Juhong, and C. Pintavirooj, “Design and Development of an Assistive System Based on Eye Tracking,” *Electronics (MDPI)*, 2022.  
-2. H. Zhang, Y. Chen, and Q. Wu, “An Eye Tracker Based on Webcam and Its Preliminary Applications,” *ScienceDirect (Elsevier)*, 2022.  
-3. S. Sivasangari, G. Ganga, and K. Dhanasekar, “Eyeball Movement Based Cursor Control Using Raspberry Pi and OpenCV,” *IJITEE*, 2020.
-
----
-
-## 📜 License
-This project is developed for academic purposes as part of a final-year B.Tech project.
-
